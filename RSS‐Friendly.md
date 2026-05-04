@@ -20,11 +20,9 @@ Here are some popular accounts:
 |$${\\color{gold}▉}$$|<a href='https://x.com/ABC7NY'>ABC7NY</a>|Eyewitness News|2008-10-13|728,093|489,933|
 |$${\\color{gold}▉}$$|<a href='https://x.com/ABC'>ABC</a>|ABC News|2009-04-04|18,239,300|503,613|
 |$${\\color{gold}▉}$$|<a href='https://x.com/AJEnglish'>AJEnglish</a>|Al Jazeera English|2007-04-17|9,759,426|430,037|
-|$${\\color{gold}▉}$$|<a href='https://x.com/AnthropicAI'>AnthropicAI</a>|Anthropic|2021-01-25|1,221,545|1,521|
 |$${\\color{grey}▉}$$|<a href='https://x.com/AOC'>AOC</a>|Alexandria Ocasio-Cortez|2010-04-28|12,735,636|16,159|
 |$${\\color{gold}▉}$$|<a href='https://x.com/AP'>AP</a>|The Associated Press|2009-06-26|15,869,621|392,160|
 |$${\\color{gold}▉}$$|<a href='https://x.com/arstechnica'>arstechnica</a>|Ars Technica|2007-01-28|1,373,143|151,086|
-|$${\\color{blue}▉}$$|<a href='https://x.com/atrupar'>atrupar</a>|Aaron Rupar|2011-04-26|1,095,588|193,766|
 |$${\\color{gold}▉}$$|<a href='https://x.com/BBCBreaking'>BBCBreaking</a>|BBC Breaking News|2007-04-22|49,998,065|43,594|
 |$${\\color{gold}▉}$$|<a href='https://x.com/BBCWorld'>BBCWorld</a>|BBC News (World)|2007-02-01|42,045,837|407,714|
 |$${\\color{grey}▉}$$|<a href='https://x.com/BernieSanders'>BernieSanders</a>|Bernie Sanders|2010-11-17|14,887,811|22,549|
@@ -50,8 +48,6 @@ Here are some popular accounts:
 |$${\\color{gold}▉}$$|<a href='https://x.com/FRANCE24'>FRANCE24</a>|FRANCE 24|2007-03-23|3,860,515|414,107|
 |$${\\color{grey}▉}$$|<a href='https://x.com/GermanyDiplo'>GermanyDiplo</a>|GermanForeignOffice|2012-01-02|351,152|20,487|
 |$${\\color{gold}▉}$$|<a href='https://x.com/Gizmodo'>Gizmodo</a>|Gizmodo|2007-03-29|2,485,521|222,818|
-|$${\\color{gold}▉}$$|<a href='https://x.com/GoogleDeepMind'>GoogleDeepMind</a>|Google DeepMind|2016-01-19|1,418,081|4,365|
-|$${\\color{gold}▉}$$|<a href='https://x.com/grok'>grok</a>|Grok|2023-11-04|8,691,513|124,633,666|
 |$${\\color{gold}▉}$$|<a href='https://x.com/GWR'>GWR</a>|Guinness World Records|2008-12-12|942,638|56,087|
 |$${\\color{blue}▉}$$|<a href='https://x.com/HuffPost'>HuffPost</a>|HuffPost|2008-04-24|9,952,052|701,445|
 |$${\\color{gold}▉}$$|<a href='https://x.com/Inc'>Inc</a>|Inc.|2008-10-21|2,628,761|400,019|
