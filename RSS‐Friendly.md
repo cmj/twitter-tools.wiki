@@ -6,7 +6,7 @@ Since the change in April 2023, almost all timelines now display their most-like
 
 Most, if not all government accounts are available in the standard newest-first format. Many major news organizations, as well as a large number of seemingly hand-selected accounts are also available.
 
-*These accounts can be used in RSS readers*
+*These accounts can be used in RSS readers with services that don't require authentication to Twitter*
 
  - All NWS accounts listed on this page https://www.weather.gov/nws_x
 
