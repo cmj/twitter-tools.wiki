@@ -50,6 +50,7 @@ Here are some popular accounts:
 |$${\\color{gold}▉}$$|<a href='https://x.com/Gizmodo'>Gizmodo</a>|Gizmodo|2007-03-29|2,485,521|222,818|
 |$${\\color{gold}▉}$$|<a href='https://x.com/GWR'>GWR</a>|Guinness World Records|2008-12-12|942,638|56,087|
 |$${\\color{blue}▉}$$|<a href='https://x.com/HuffPost'>HuffPost</a>|HuffPost|2008-04-24|9,952,052|701,445|
+|$${\\color{gold}▉}$$|<a href='https://x.com/IGN'>IGN</a>|IGN|2009-01-13|10,201,583|263,997|
 |$${\\color{gold}▉}$$|<a href='https://x.com/Inc'>Inc</a>|Inc.|2008-10-21|2,628,761|400,019|
 |$${\\color{grey}▉}$$|<a href='https://x.com/Keir_Starmer'>Keir_Starmer</a>|Keir Starmer|2014-04-03|2,225,126|11,366|
 |$${\\color{gold}▉}$$|<a href='https://x.com/KIRO7Seattle'>KIRO7Seattle</a>|KIRO 7|2009-02-17|440,259|352,760|
@@ -78,6 +79,7 @@ Here are some popular accounts:
 |$${\\color{blue}▉}$$|<a href='https://x.com/NTSB_Newsroom'>NTSB_Newsroom</a>|NTSB Newsroom|2016-06-15|135,422|7,138|
 |$${\\color{gold}▉}$$|<a href='https://x.com/nvidia'>nvidia</a>|NVIDIA|2009-07-30|2,484,311|13,977|
 |$${\\color{gold}▉}$$|<a href='https://x.com/OpenAI'>OpenAI</a>|OpenAI|2015-12-06|4,810,179|1,816|
+|$${\\color{gold}▉}$$|<a href='https://x.com/pcgamer'>pcgamer</a>|PC Gamer|2008-10-14|3,366,411|169,156|
 |$${\\color{gold}▉}$$|<a href='https://x.com/pitchfork'>pitchfork</a>|Pitchfork|2008-03-06|2,908,709|177,070|
 |$${\\color{gold}▉}$$|<a href='https://x.com/Polymarket'>Polymarket</a>|Polymarket|2020-05-15|1,469,775|26,394|
 |$${\\color{grey}▉}$$|<a href='https://x.com/POTUS'>POTUS</a>|President Donald J. Trump|2025-01-15|4,170,659|2,371|
